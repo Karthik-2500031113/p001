@@ -1,0 +1,7 @@
+.App h1{
+  color: black;
+  font-size: 80px;
+}
+.App h3, .App h4, .App h5{
+  color: blueviolet;
+}
