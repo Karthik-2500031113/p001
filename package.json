@@ -3,7 +3,8 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://Karthik-2500031113.github.io/p001/",
+  "homepage": "https://github.com/Karthik-2500031113/p001.git",
+  
   "scripts": {
     "dev": "vite",
     "build": "vite build",
